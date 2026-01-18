@@ -1,0 +1,37 @@
+:root{
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  color: #111;
+}
+body{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  min-height:100vh;
+  margin:0;
+  background:#f7f9fc;
+}
+main{
+  width:min(920px,95%);
+  background:white;
+  padding:20px;
+  border-radius:10px;
+  box-shadow:0 6px 30px rgba(20,30,50,0.08);
+}
+.file-drop{
+  display:block;
+  border:2px dashed #cbd5e1;
+  padding:18px;
+  text-align:center;
+  border-radius:8px;
+  cursor:pointer;
+  margin-bottom:12px;
+  background:#fbfdff;
+}
+.file-drop input{ display:none; }
+.controls{ display:flex; gap:12px; align-items:center; margin-bottom:12px; flex-wrap:wrap;}
+.controls label{ display:flex; gap:8px; align-items:center; }
+button{ padding:8px 12px; border-radius:6px; border:0; background:#2563eb; color:white; cursor:pointer;}
+button:disabled{ opacity:.5; cursor:default;}
+#preview-area{ margin-top:12px; }
+#status{ margin-top:12px; color:#334155; font-size:14px; }
+canvas, video{ max-width:100%; border-radius:6px; background:#000; }

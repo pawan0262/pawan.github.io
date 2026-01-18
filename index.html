@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Images → Video (WebM)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main>
+    <h1>Images → Video (WebM)</h1>
+
+    <label class="file-drop">
+      <input id="file-input" type="file" accept="image/*" multiple>
+      <span>Click or drop images here</span>
+    </label>
+
+    <div class="controls">
+      <label>Duration per image (seconds)
+        <input id="duration" type="number" min="0.2" step="0.1" value="2">
+      </label>
+      <label>Frame rate (fps)
+        <input id="fps" type="number" min="1" max="60" step="1" value="25">
+      </label>
+      <button id="create-btn" disabled>Create Video</button>
+    </div>
+
+    <div id="preview-area">
+      <canvas id="canvas" hidden></canvas>
+      <video id="video-preview" controls hidden></video>
+    </div>
+
+    <div id="status"></div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
